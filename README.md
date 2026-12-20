@@ -3,7 +3,7 @@
 **Student:** Ali Ilyubayev  
 **Group:** SE-2532  
 **Student ID last digit / variant:** 0  
-**Resource:** Tasks ()
+**Resource:** Tasks (`/api/tasks`)
 
 A REST-style JSON API built with Node.js 22+ and built-in modules only. There are no runtime dependencies.
 
@@ -16,7 +16,7 @@ npm start
 npm run dev
 ```
 
-The default URL is http://localhost:3000. To change the port on PowerShell use `:PORT = "4000"; npm start`. On Bash use `PORT=4000 npm start`.
+The default URL is http://localhost:3000. To change the port on PowerShell use `$env:PORT = "4000"; npm start`. On Bash use `PORT=4000 npm start`.
 
 The initial dataset in `data/tasks.json` contains five tasks. For examples below, replace `ID` with the UUID returned by the create request, or use the first sample ID `91ca41ff-107b-49f8-920d-2d85b8cc591b`. The curl examples use Bash syntax; on Windows you can import the Postman collection instead.
 
