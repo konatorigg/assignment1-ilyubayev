@@ -1,0 +1,44 @@
+[
+  {
+    "id": "91ca41ff-107b-49f8-920d-2d85b8cc591b",
+    "title": "Prepare lecture notes",
+    "description": "Review HTTP and routing.",
+    "status": "done",
+    "dueDate": "2027-01-04",
+    "createdAt": "2026-12-20T15:10:08.718Z",
+    "updatedAt": "2026-12-20T15:10:08.718Z"
+  },
+  {
+    "id": "17dc0981-e628-4eb8-a320-b619bbf556a5",
+    "title": "Build Node.js API",
+    "description": "Implement CRUD endpoints.",
+    "status": "in-progress",
+    "dueDate": "2027-01-05",
+    "createdAt": "2026-12-20T15:10:08.718Z",
+    "updatedAt": "2026-12-20T15:10:08.718Z"
+  },
+  {
+    "id": "a4fd50c0-8c08-4b2f-b863-8628c5d65b70",
+    "title": "Test Postman requests",
+    "status": "todo",
+    "dueDate": "2027-01-06",
+    "createdAt": "2026-12-20T15:10:08.718Z",
+    "updatedAt": "2026-12-20T15:10:08.718Z"
+  },
+  {
+    "id": "93749fb7-6598-442b-bf1f-8dc121f8dcc3",
+    "title": "Read JSON file",
+    "description": "Practice asynchronous storage.",
+    "status": "done",
+    "createdAt": "2026-12-20T15:10:08.718Z",
+    "updatedAt": "2026-12-20T15:10:08.718Z"
+  },
+  {
+    "id": "2ded1bda-892a-4a93-bc2d-178495076597",
+    "title": "Prepare oral defense",
+    "status": "todo",
+    "dueDate": "2027-01-09",
+    "createdAt": "2026-12-20T15:10:08.718Z",
+    "updatedAt": "2026-12-20T15:10:08.718Z"
+  }
+]
