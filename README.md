@@ -58,7 +58,3 @@ Import the collection in Postman, run the server, and use the Collection Runner 
 ## Response formats
 
 Successful single-record responses use a data object; list responses include count and data. Errors contain status and message, and validation failures include details. DELETE returns 204 with no body. POST includes a Location header. Known paths with unsupported methods include the Allow header.
-
-## AI usage
-
-ChatGPT was used to draft the implementation, sample records, documentation, Postman collection and automated verification. The student should review, understand and adapt the project before the oral defense.
